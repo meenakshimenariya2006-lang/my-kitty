@@ -1,0 +1,92 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Propose Day ❤️</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe Script', cursive; }
+    body {
+      height: 100vh;
+      background: linear-gradient(135deg, #ffd1dc, #ffe6f0);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .screen {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      transition: opacity 1s ease;
+    }
+    h1, p {
+      color: #8b0033;
+      margin: 10px;
+      animation: fadeIn 2s ease;
+    }
+    button {
+      margin-top: 30px;
+      padding: 15px 40px;
+      font-size: 20px;
+      border: none;
+      border-radius: 40px;
+      background: #ff4d6d;
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 0 20px rgba(255,77,109,0.6);
+      animation: pulse 2s infinite;
+    }
+    button:hover { transform: scale(1.05); }@keyframes pulse {
+  0% { box-shadow: 0 0 15px rgba(255,77,109,0.5); }
+  50% { box-shadow: 0 0 30px rgba(255,77,109,0.9); }
+  100% { box-shadow: 0 0 15px rgba(255,77,109,0.5); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hidden { opacity: 0; pointer-events: none; }
+
+/* Hands scene */
+.hands-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle, #fff0f5, #ffd1dc);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hand {
+  position: absolute;
+  width: 180px;
+  transition: all 2s ease;
+}
+.hand.left { left: -200px; }
+.hand.right { right: -200px; }
+.hand.show.left { left: calc(50% - 220px); }
+.hand.show.right { right: calc(50% - 220px); }
+
+.ring {
+  position: absolute;
+  width: 60px;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+.ring.show { opacity: 1; }
+
+.final-text {
+  position: absolute;
+  bottom: 80px;
+  font-size: 28px;
+  color: #8b0033;
+  opacity: 0;
+  animation: fadeIn 2s ease forwards;
+  animation-delay: 3s;
+}
